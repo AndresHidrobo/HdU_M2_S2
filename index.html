@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <!-- Header usando flexbox -->
+        <h1>Mi Portafolio</h1>
+        <nav>
+            <ul class="nav-flex">
+                <li><a href="#aboutme">Sobre mí</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="mascotas.html">Mis Mascotas</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!--Sección sobre mí-->
+    <section id="aboutme">
+        <h1>Sobre mi</h1>
+        <p>Soy Andrés Hidrobo, soy de Venezuela y soy estudiante universitario en el Politécnico Jaime Isaza Cadavid, tambien estoy recibiendo formación por parte del centro de entrenamiento de Riwi.</p>
+    </section>
+    <!--Proyectos usando GRID-->
+    <section id="proyectos">
+        <h2>Proyectos</h2>
+        <!--Contenedor GRID-->
+        <div class="grid-proyectos">
+            <div class="cardproject"><a href="#">Página Web</a></div>
+            <div class="cardproject"><a href="#">Aplicación CRUD</a></div>
+            <div class="cardproject"><a href="#">Mini juego en JS</a></div>
+            <div class="cardproject"><a href="#">Sistema de Login</a></div>
+            <div class="cardproject"><a href="#">API REST</a></div>
+            <div class="cardproject"><a href="#">Dashboard Web</a></div>
+        </div>
+    </section>
+    <!-- Sección Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <label>Nombre:
+                <input type="text" placeholder="Tu nombre" required>
+            </label>
+            <br><br>
+
+            <label>Correo:
+                <input type="email" placeholder="tuemail@gmail.com" required>
+            </label>
+            <br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</body>
+</html>
